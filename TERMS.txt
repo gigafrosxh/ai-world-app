@@ -1,0 +1,8 @@
+AI World | End user terms for the free test build
+
+By using this build you agree to these terms. You may run the game for evaluation. Unreal Engine and its licensed technology may only be used as an inseparable part of this game in object code form, as necessary to run it. To the fullest extent permitted by applicable law, all representations, warranties, conditions and liabilities related to the Unreal Engine licensed technology are expressly disclaimed. Mandatory rights remain unaffected.
+
+Unreal Engine is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere.
+Unreal Engine, Copyright 1998 - 2026, Epic Games, Inc. All rights reserved.
+
+Separate terms apply to any model or service you obtain yourself. No model weights are distributed with this game.

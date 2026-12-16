@@ -1,0 +1,28 @@
+# AI World
+
+Zwei autonome Figuren, eine unbewohnte Insel und ein lokales Sprachmodell. Beobachte Arin und Mira, folge ihren Entscheidungen oder untersuche, warum die Simulation einen Vorschlag abgelehnt hat.
+
+[Windows-Alpha herunterladen](https://github.com/gigafrosxh/ai-world-app/releases/download/v0.1.0-alpha.1/AIWorld-0.1.0-alpha.1-Win64.zip) · [Versionshistorie](CHANGELOG.md) · [Nutzungsbedingungen](TERMS.txt)
+
+![Spielaufnahme mit beiden Gründern](Preview.png)
+
+## Installation
+
+1. Windows 11 x64, DirectX 11 und aktuelle Microsoft Visual C++ x64 Runtime bereitstellen. Testsystem mit 32 GB RAM und RTX 4070 SUPER. Mindestleistung noch nicht ermittelt.
+2. [Ollama](https://ollama.com/download/windows) installieren. In PowerShell `ollama pull llama3.2` ausführen und Ollama laufen lassen. Modell separat unter den Bedingungen des Anbieters. Keine kostenpflichtige API erforderlich.
+3. ZIP vollständig entpacken, TERMS.txt lesen und AIWorld.exe starten. Der erste Modellstart kann dauern. Offline warten die Figuren, die Simulationszeit läuft weiter.
+
+## Beobachtung
+
+| Taste | Funktion |
+|---|---|
+| 1, 2 oder Tab | Person verfolgen oder wechseln |
+| F, WASD, Q/E und Maus | Freie Kamera |
+| Mausrad | Verfolgungsabstand |
+| P | Modellprotokoll und Bevölkerungsansicht |
+| Leertaste, Pfeile hoch/runter | Pause und Tempo |
+| F5 / F9 | Einen Spielstand speichern oder laden |
+| Linke Umschalttaste + R | Welt neu beginnen |
+| Alt + F4 | Beenden |
+
+Dies ist ein experimenteller Development-Build mit englischer Oberfläche. Generierte Texte können unpassend oder fehlerhaft sein. Das Spiel ist keine wissenschaftliche Vorhersage.
