@@ -1,3 +1,20 @@
+# v0.1.0-alpha.3 · 16.12.2026
+
+## First Person und Gespräche
+
+Mit **V** betrittst du die Welt als Helfer. Sieh Arin oder Mira aus höchstens fünf Metern Entfernung an und drücke **T**. Beim Schreiben pausiert die Welt. **Enter** sendet deine Nachricht, **Esc** bricht ab. Die Figuren können selbst um Hilfe bitten.
+
+Sammle mit **E** Beeren oder Wasser. **B** gibt der ausgewählten Person Beeren, **R** Wasser. Mit **G** zeigst du ihr eine nahe Quelle. Ob sie dorthin geht, entscheidet sie selbst.
+
+Bei kritischen Bedürfnissen oder laufender Modellanfrage bremst der Zeitraffer. Eine Warnung zeigt, wer Hilfe braucht. Die Simulation protokolliert Todesursachen. Das Überleben bleibt offen.
+
+Windows x64, experimenteller Development-Build. [Installation mit Ollama und Steuerung](https://github.com/gigafrosxh/ai-world-app#installation). Die macOS-App steht noch aus.
+
+28 automatisierte Prüfungen bestanden. Eingabe und lokale Modellantwort im Windows-Paket getestet.
+
+SHA-256 (Windows)  
+d023cd7044ee4c86a5abfcf6d9ee7fdd3c54598ee6a6b210e1e567686dd4f302
+
 # v0.1.0-alpha.2 · 16.12.2026
 
 Arin und Mira gehen zum Sammeln und Trinken selbstständig zu sichtbaren Ressourcen. Erst am Ziel prüfen sie, ob noch etwas vorhanden ist. Die Figuren können aneinander vorbeigehen. Bei abgeschnittenen Antworten bekommt das lokale Modell eine kürzere Anfrage mit den verfügbaren Aktionen.
@@ -23,4 +40,5 @@ Bekannte Grenzen sind wiederholte oder ungültige Handlungen, fragmentarische Zi
 SHA-256 des Windows-ZIP-Pakets
 
 `f622762c71677f97b7625b4aa2081ad809d3bb3c89e9f170e840bc6629039bb8`
+
 
