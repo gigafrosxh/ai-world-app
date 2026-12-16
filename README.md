@@ -2,9 +2,11 @@
 
 Zwei autonome Figuren, eine unbewohnte Insel und ein lokales Sprachmodell. Beobachte Arin und Mira, folge ihren Entscheidungen oder untersuche, warum die Simulation einen Vorschlag abgelehnt hat.
 
-[Windows-Alpha herunterladen](https://github.com/gigafrosxh/ai-world-app/releases/download/v0.1.0-alpha.1/AIWorld-0.1.0-alpha.1-Win64.zip) · [Versionshistorie](CHANGELOG.md) · [Nutzungsbedingungen](TERMS.txt)
+[Windows-Alpha herunterladen](https://github.com/gigafrosxh/ai-world-app/releases/download/v0.1.0-alpha.2/AIWorld-0.1.0-alpha.2-Win64.zip) · [Versionshistorie](CHANGELOG.md) · [Nutzungsbedingungen](TERMS.txt)
 
 ![Spielaufnahme mit beiden Gründern](Preview.png)
+
+**v0.1.0-alpha.2** ist für Windows x64 verfügbar. Die macOS-App folgt nach dem Build und Test auf einem Mac.
 
 ## Installation
 
@@ -18,6 +20,7 @@ Zwei autonome Figuren, eine unbewohnte Insel und ein lokales Sprachmodell. Beoba
 |---|---|
 | 1, 2 oder Tab | Person verfolgen oder wechseln |
 | F, WASD, Q/E und Maus | Freie Kamera |
+| A / D beim Verfolgen | Kamera um die Figur drehen |
 | Mausrad | Verfolgungsabstand |
 | P | Modellprotokoll und Bevölkerungsansicht |
 | Leertaste, Pfeile hoch/runter | Pause und Tempo |
