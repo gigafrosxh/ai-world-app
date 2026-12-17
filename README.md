@@ -1,6 +1,10 @@
 # AI World
 
-[Motor Lab v0.2.0-alpha.1 für Mac herunterladen](https://github.com/gigafrosxh/ai-world-app/releases/download/v0.2.0-alpha.1/AIWorld-0.2.0-alpha.1-Mac.zip)
+## Insel-Simulation mit Arin und Mira
+
+[Insel für Mac · 0.1.0-alpha.4](https://github.com/gigafrosxh/ai-world-app/releases/download/v0.1.0-alpha.4/AIWorld-0.1.0-alpha.4-Mac.zip) · [Insel für Windows · 0.1.0-alpha.3](https://github.com/gigafrosxh/ai-world-app/releases/download/v0.1.0-alpha.3/AIWorld-0.1.0-alpha.3-Win64.zip)
+
+**Für den Mac-Build 0.2.0-alpha.1** ist die Insel ebenfalls enthalten. [Inselstarter herunterladen](https://github.com/gigafrosxh/ai-world-app/releases/download/v0.2.0-alpha.1/Start-Insel-Mac.zip), entpacken und nur die Datei `Start-Insel.command` neben `AIWorld.app` kopieren. Den Starter öffnen und den persönlichen Token eingeben. Spielzustand, Erinnerungen und Chattexte gehen an ai-api.fnsndn.at. Dieser Modus nutzt externe Modelle. Der separate Motorikversuch steuert die Figuren auf der Insel noch nicht.
 
 ## Motor Lab für Apple Silicon
 
