@@ -1,12 +1,22 @@
 # AI World
 
-## Insel-Simulation mit Arin und Mira
+[Insel und Motor Lab für Mac herunterladen · v0.2.0-alpha.2](https://github.com/gigafrosxh/ai-world-app/releases/download/v0.2.0-alpha.2/AIWorld-0.2.0-alpha.2-Mac.zip) · [Windows-Insel · v0.1.0-alpha.3](https://github.com/gigafrosxh/ai-world-app/releases/download/v0.1.0-alpha.3/AIWorld-0.1.0-alpha.3-Win64.zip)
 
-[Insel für Mac · 0.1.0-alpha.4](https://github.com/gigafrosxh/ai-world-app/releases/download/v0.1.0-alpha.4/AIWorld-0.1.0-alpha.4-Mac.zip) · [Insel für Windows · 0.1.0-alpha.3](https://github.com/gigafrosxh/ai-world-app/releases/download/v0.1.0-alpha.3/AIWorld-0.1.0-alpha.3-Win64.zip)
+## Insel mit Arin und Mira
+
+**Start auf Apple Silicon** — ZIP vollständig entpacken und im Ordner MotorLab `Start-Insel.command` öffnen. Beide Starter liegen bereits bei. Die Insel benötigt einen persönlichen API-Token und sendet Spielzustand, Erinnerungen und Chattexte an ai-api.fnsndn.at. `Start-MotorLab.command` öffnet den separaten lokalen Versuch ohne Token.
+
+- Bei zwei Menschen beträgt die natürliche Altersgrenze 1.000 Jahre. Mit der Zahl der Lebenden steigt die Alterungsrate ab dem Erwachsenenalter. Hunger, Durst und Krankheiten bleiben gefährlich.
+- Die Figuren können zu bekannten Beerensträuchern zurückkehren. Erst vor Ort sehen sie, ob noch Beeren da sind. Bei Hunger mit Nahrung im Inventar wird der Zeitraffer begrenzt.
+- 51 Inselprüfungen bestanden. Im siebentägigen Test folgten beide Figuren der Prognose des Spiels. Ein freier Langzeittest mit dem Servermodell steht aus.
+
+Experimenteller Mac-Build, ad hoc signiert und nicht notarisiert. Gatekeeper kann den Start blockieren. Für Windows bleibt [Alpha 3 der Insel](https://github.com/gigafrosxh/ai-world-app/releases/tag/v0.1.0-alpha.3) verfügbar.
+
+## Ältere Versionen
 
 **Für den Mac-Build 0.2.0-alpha.1** ist die Insel ebenfalls enthalten. [Inselstarter herunterladen](https://github.com/gigafrosxh/ai-world-app/releases/download/v0.2.0-alpha.1/Start-Insel-Mac.zip), entpacken und nur die Datei `Start-Insel.command` neben `AIWorld.app` kopieren. Den Starter öffnen und den persönlichen Token eingeben. Spielzustand, Erinnerungen und Chattexte gehen an ai-api.fnsndn.at. Dieser Modus nutzt externe Modelle. Der separate Motorikversuch steuert die Figuren auf der Insel noch nicht.
 
-## Motor Lab für Apple Silicon
+## Motor Lab für Apple Silicon · v0.2.0-alpha.1
 
 [Mac-DMG](https://github.com/gigafrosxh/ai-world-app/releases/download/v0.2.0-alpha.1/AIWorld-0.2.0-alpha.1-Mac.dmg) · [Mac-ZIP](https://github.com/gigafrosxh/ai-world-app/releases/download/v0.2.0-alpha.1/AIWorld-0.2.0-alpha.1-Mac.zip) · Bei Verwendung des DMG alle Dateien gemeinsam in einen eigenen Ordner kopieren.
 

@@ -1,3 +1,15 @@
+# v0.2.0-alpha.2 · 17.12.2026
+
+## Insel mit Arin und Mira
+
+**Start auf Apple Silicon** — ZIP vollständig entpacken und im Ordner MotorLab `Start-Insel.command` öffnen. Beide Starter liegen bereits bei. Die Insel benötigt einen persönlichen API-Token und sendet Spielzustand, Erinnerungen und Chattexte an ai-api.fnsndn.at. `Start-MotorLab.command` öffnet den separaten lokalen Versuch ohne Token.
+
+- Bei zwei Menschen beträgt die natürliche Altersgrenze 1.000 Jahre. Mit der Zahl der Lebenden steigt die Alterungsrate ab dem Erwachsenenalter. Hunger, Durst und Krankheiten bleiben gefährlich.
+- Die Figuren können zu bekannten Beerensträuchern zurückkehren. Erst vor Ort sehen sie, ob noch Beeren da sind. Bei Hunger mit Nahrung im Inventar wird der Zeitraffer begrenzt.
+- 51 Inselprüfungen bestanden. Im siebentägigen Test folgten beide Figuren der Prognose des Spiels. Ein freier Langzeittest mit dem Servermodell steht aus.
+
+Experimenteller Mac-Build, ad hoc signiert und nicht notarisiert. Gatekeeper kann den Start blockieren. Für Windows bleibt [Alpha 3 der Insel](https://github.com/gigafrosxh/ai-world-app/releases/tag/v0.1.0-alpha.3) verfügbar.
+
 # v0.2.0-alpha.1 · 17.12.2026
 
 ## Motor Lab für Apple Silicon
