@@ -1,3 +1,15 @@
+# v0.1.0-alpha.4 · 17.12.2026
+
+## Erste Mac-Alpha für Apple Silicon
+
+Arin und Mira schätzen vor einer Entscheidung ab, wie sich Hunger, Durst und Energie in den nächsten drei Stunden entwickeln könnten. Sie berücksichtigen Wegzeiten und laufende Verdauung. Kritischer Hunger oder Durst beendet auch in der Prognose den Schlaf. Die Figuren können weiterhin andere Ziele verfolgen und Fehlentscheidungen treffen.
+
+**Zugang erforderlich.** Beide Figuren nutzen Qwen 3.6 über ai-api.fnsndn.at. Die App sendet Spielzustand, Erinnerungen und Chattexte an diesen Server. Keine sensiblen Daten eingeben. Ohne gültigen persönlichen API-Token warten die Figuren, während die Spielzeit weiterläuft.
+
+ZIP entpacken, TERMS.txt lesen und `Start-AIWorld.command` öffnen. Den Token verdeckt eingeben und mit Enter bestätigen. Er gilt für diesen Start. Ein lokales KI-Modell ist nicht erforderlich.
+
+Experimenteller ARM64-Development-Build ohne Apple-Notarisierung. Gatekeeper kann den Start blockieren. Windows bleibt bei [Alpha 3](https://github.com/gigafrosxh/ai-world-app/releases/tag/v0.1.0-alpha.3).
+
 # v0.1.0-alpha.3 · 16.12.2026
 
 ## First Person und Gespräche
