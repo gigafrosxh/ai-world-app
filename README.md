@@ -1,5 +1,21 @@
 # AI World
 
+[Motor Lab v0.2.0-alpha.1 für Mac herunterladen](https://github.com/gigafrosxh/ai-world-app/releases/download/v0.2.0-alpha.1/AIWorld-0.2.0-alpha.1-Mac.zip)
+
+## Motor Lab für Apple Silicon
+
+Zwei unabhängige Steuerungen lernen, je ein Gelenk bei fixiertem Fuß gegen wechselnde Lasten zu stabilisieren. Der Prüfstand startet lokal ohne Sprachmodell und API-Schlüssel. Freies Stehen und Gehen sind noch nicht Teil des Versuchs.
+
+**Start** — ZIP vollständig entpacken, TERMS.txt lesen und `Start-MotorLab.command` öffnen. Das Skript startet die App im Fenster, da der Vollbildstart beim Test hängen blieb. Der Development-Build ist ad hoc signiert und nicht notarisiert. Gatekeeper kann den Start blockieren.
+
+**Bedienung** — Leertaste pausiert, N führt in Pause einen Schritt aus. Die Pfeiltasten hoch und runter ändern das Tempo. F5 und F9 speichern und laden. Alle 60 simulierten Sekunden wird derselbe Speicherplatz überschrieben.
+
+**Messung** — Bei 54 von 64 Startwerten sank die Winkelabweichung gegenüber eingefrorenen Startgewichten. Details stehen in MotorLab.md im Paket.
+
+Diese Vorabversion enthält ausschließlich macOS ARM64. Die früheren Inselversionen bleiben für [Windows x64](https://github.com/gigafrosxh/ai-world-app/releases/tag/v0.1.0-alpha.3) und [macOS](https://github.com/gigafrosxh/ai-world-app/releases/tag/v0.1.0-alpha.4) verfügbar.
+
+## Inselprototyp · Version 0.1.0
+
 Zwei autonome Figuren, eine unbewohnte Insel und ein Sprachmodell. Beobachte Arin und Mira, folge ihren Entscheidungen oder untersuche, warum die Simulation einen Vorschlag abgelehnt hat.
 
 [Mac-Alpha herunterladen](https://github.com/gigafrosxh/ai-world-app/releases/download/v0.1.0-alpha.4/AIWorld-0.1.0-alpha.4-Mac.zip) · [Windows-Alpha herunterladen](https://github.com/gigafrosxh/ai-world-app/releases/download/v0.1.0-alpha.3/AIWorld-0.1.0-alpha.3-Win64.zip) · [Versionshistorie](CHANGELOG.md) · [Nutzungsbedingungen](TERMS.txt)
