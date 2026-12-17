@@ -8,6 +8,8 @@
 
 ## Motor Lab für Apple Silicon
 
+[Mac-DMG](https://github.com/gigafrosxh/ai-world-app/releases/download/v0.2.0-alpha.1/AIWorld-0.2.0-alpha.1-Mac.dmg) · [Mac-ZIP](https://github.com/gigafrosxh/ai-world-app/releases/download/v0.2.0-alpha.1/AIWorld-0.2.0-alpha.1-Mac.zip) · Bei Verwendung des DMG alle Dateien gemeinsam in einen eigenen Ordner kopieren.
+
 Zwei unabhängige Steuerungen lernen, je ein Gelenk bei fixiertem Fuß gegen wechselnde Lasten zu stabilisieren. Der Prüfstand startet lokal ohne Sprachmodell und API-Schlüssel. Freies Stehen und Gehen sind noch nicht Teil des Versuchs.
 
 **Start** — ZIP vollständig entpacken, TERMS.txt lesen und `Start-MotorLab.command` öffnen. Das Skript startet die App im Fenster, da der Vollbildstart beim Test hängen blieb. Der Development-Build ist ad hoc signiert und nicht notarisiert. Gatekeeper kann den Start blockieren.
