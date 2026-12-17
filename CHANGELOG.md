@@ -1,3 +1,13 @@
+# v0.2.0-alpha.3 · 17.12.2026
+
+## Insel mit Arin und Mira
+
+AI World startet direkt auf der Insel. Im Paket gibt es nur noch einen Starter. Die populationsabhängige Alterung und die Erinnerung an Beerensträucher aus Alpha 2 bleiben erhalten.
+
+**Mac mit Apple Silicon** — ZIP vollständig entpacken, TERMS.txt lesen und im Ordner AIWorld `Start-Insel.command` öffnen. Den persönlichen API-Token eingeben. Der Starter öffnet die App im Fenster und speichert den Token nicht.
+
+Die Figuren senden Spielzustand, Erinnerungen und Chattexte an ai-api.fnsndn.at. Ohne gültigen Zugang warten sie, während die Zeit weiterläuft. Die App ist ad hoc signiert und nicht notarisiert. Gatekeeper kann den Start blockieren.
+
 # v0.2.0-alpha.2 · 17.12.2026
 
 ## Insel mit Arin und Mira
